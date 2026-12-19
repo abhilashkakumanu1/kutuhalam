@@ -30,12 +30,12 @@ npm run build     # type-check + build to dist/
 npm run preview   # serve dist/ locally
 ```
 
-## Deploy (Cloudflare Pages)
-1. Push this repo to GitHub.
-2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick the repo.
-3. Framework preset: Vite (or set manually) · Build command: `npm run build` · Output directory: `dist`.
-4. Project → Custom domains → add `kutuhalam.abhilashkakumanu.com`. If `abhilashkakumanu.com` is on Cloudflare DNS, the CNAME `kutuhalam` → `<project>.pages.dev` is created for you; otherwise add it at your DNS provider.
-5. Every push to `main` redeploys automatically; other branches get preview URLs.
+## Deploy (Cloudflare Pages, Git-connected)
+Already set up. Cloudflare Pages project `kutuhalam` is connected to this GitHub repo:
+- Build command `npm run build`, output `dist`, Node version from `.node-version`.
+- **Every push to `main` deploys to production** (https://kutuhalam.abhilashkakumanu.com, also `kutuhalam.pages.dev`).
+- Other branches and pull requests get their own preview URLs.
+- Custom domain `kutuhalam.abhilashkakumanu.com` = CNAME `kutuhalam` → `kutuhalam.pages.dev` in Cloudflare DNS.
 
 ## Analytics
 Cloudflare Web Analytics (free, cookieless, no banner): Pages project → Metrics → Web Analytics → Enable. Cloudflare injects the beacon; no code change. (Manual snippet alternative is commented in `index.html`.)
