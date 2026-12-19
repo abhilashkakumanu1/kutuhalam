@@ -1,6 +1,10 @@
 # Materials list
 
-Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anything small, breakable or edible. Prices vary by city and season, so check locally; electronics are usually cheapest from local electronics markets or online component shops.
+**Students and teams buy these themselves.** The program does not supply kits; sourcing is part of the learning (see Overview §3.2). Use this chapter as the master list: each Saturday, share the next week's items as a shopping list split into *each student* and *each team*.
+
+Quantities below are for a whole class of **6 teams of 5 (30 students)**, so a facilitator can see the full picture; divide by 6 for one team, by 30 for one student. Where a table says *per team*, the team buys one set and splits the cost. Buy a few spares of anything small, breakable or edible. Prices vary by city and season: compare at least two sources; electronics are usually cheapest at local electronics markets or online component shops, and online orders can take a week.
+
+**Venue items** (projector or whiteboard, tables, water) come with the room, not from students.
 
 ## Every session
 
@@ -11,7 +15,7 @@ Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anythin
 | Coloured markers and chart paper | 6 sets + 50 sheets |
 | Calculators (or phones in calculator mode) | 15 |
 | Tape, glue sticks, scissors | 6 sets |
-| Projector or large whiteboard | 1 |
+| Projector or large whiteboard (venue) | 1 |
 
 ## Finance
 
@@ -25,7 +29,7 @@ Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anythin
 | Dice | 30 | F5 |
 | Paper portfolio sheets | 30 | F5 |
 | Business plan templates | 6 | F6 |
-| Seed money for mini-businesses | equal amount per team (organisers decide) | F6 |
+| Seed money for mini-businesses | small equal contribution per team member (agreed with parents) | F6 |
 | Scam message cards (fictional) | 6 sets of 20 | F7 |
 
 ## Mechatronics (per team × 6)
@@ -52,7 +56,7 @@ Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anythin
 | Small screwdriver set | 1 | M4 |
 | Arduino Uno (or compatible) + USB cable | 1 | M5 |
 | IR line sensor modules (TCRT5000 type) | 2 | M5 |
-| Laptop with Arduino IDE installed | 1 | M5–M6 |
+| Laptop with Arduino IDE installed (brought by a team member) | 1 | M5–M6 |
 | Soil-moisture sensor module (bonus) | 1 | M6 |
 | **For the room:** white chart paper or flex banner + black electrical tape for the track; a spare breadboard with its backing removed; stopwatches | | M1, M5, M6 |
 
@@ -66,7 +70,7 @@ Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anythin
 | Cardboard tubes or milk/juice cartons | 30 | S2 |
 | Small plane mirrors (~5 × 5 cm) | 60 | S2 |
 | Protractors, torches, a comb | 6, 6, 1 | S2 |
-| Craft knife (adult use) | 2 | S2 |
+| Craft knife (bought by a parent; adult use only) | 2 | S2 |
 | Red cabbage | 1 | S3 |
 | Clear cups or test tubes | 40 | S3 |
 | Droppers or spoons, labels | 12, 40 | S3 |
@@ -75,7 +79,7 @@ Quantities assume **6 teams of 5 (30 students)**. Buy 10–20% spares of anythin
 | Safety glasses | 30 | S3–S4 |
 | Bananas, zip-lock bags | 8, 10 | S4 |
 | Salt, dish soap, coffee filters or cloth | small amounts | S4 |
-| Isopropyl (rubbing) alcohol, 70% or higher | 500 ml | S4 |
+| Isopropyl (rubbing) alcohol, 70% or higher (bought by a parent; facilitator handles) | 500 ml | S4 |
 | Wooden skewers | 10 | S4 |
 | Onion, tweezers, slides and cover slips, tincture of iodine | 2, 6, 12, 1 bottle | S4 |
 | Clip-on phone macro/microscope lenses | 6 | S4 |

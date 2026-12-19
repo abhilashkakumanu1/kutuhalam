@@ -96,7 +96,7 @@
 | 10–30 | **Map the labels.** Students pin their phone, clothing and food origins on the world map, connecting each to Vijayawada with string (one colour per item type). What patterns appear? |
 | 30–50 | **Draw a chain.** Each team picks one item (a T-shirt, a phone, a packet of biscuits, or rice from the delta) and draws its full supply chain on chart paper: raw materials → processing → manufacturing → transport → shop → you. Label who earns money at each step. |
 | 50–62 | **Break the chain.** Hand each team a disruption card: *a port closes*, *a flood in the cotton region*, *fuel prices double*, *one factory makes 80% of a part*. What happens down the chain? Who is hit first? Who is hit hardest? |
-| 62–72 | **Why trade at all?** Discuss: different places are good at different things; trade lets everyone have more. Trade-off: depending on others makes chains fragile. Link to their mini-business: where do *their* materials come from? |
+| 62–72 | **Why trade at all?** Discuss: different places are good at different things; trade lets everyone have more. Trade-off: depending on others makes chains fragile. Link to their mini-business and their own shopping: where did the parts in *their* robot come from? (Many electronics modules travel through several countries before reaching a Vijayawada shop.) |
 | 72–75 | **Close.** Thinking tool on the board. |
 
 **Connects to:** F1 (trade and money), F3 (prices rise when chains break), F6 (business costs), Geo2.

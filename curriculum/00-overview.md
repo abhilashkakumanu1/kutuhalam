@@ -44,6 +44,7 @@ By the end of the 12 weeks, every student should be able to:
 | **Math** | Explain two visual proofs (area of a circle, Pythagoras); recognise exponential growth; reason about simple probability; make a structured estimate (Fermi problem). |
 | **Geography** | Read a map; sketch the world and India from memory with major features; explain why the Krishna delta supports so many people; trace a product's supply chain. |
 | **Growing** | Grow a crop from seed to harvest; keep a weekly growth journal with measurements and a chart. |
+| **Sourcing** | Turn a session plan into a shopping list; find each item; compare prices from at least two sources (local shop, market, online); stay within a team budget; keep receipts. |
 | **Reading** | Read two novels and write a one-page reflection on each. |
 | **Speaking** | Speak in front of a group at least three times, ending with a demo-day talk. |
 | **Teamwork** | Work in a team of five with rotating roles; give and receive Glow & Grow feedback. |
@@ -70,14 +71,29 @@ Each team of five has five roles. **Roles rotate every week** so every student d
 | Role | Job |
 |---|---|
 | **Lead** | Keeps the team on task; makes sure everyone gets a turn with the hands-on work |
-| **Materials** | Collects materials at the start, returns and checks them at the end |
+| **Materials** | Coordinates the week's shopping list for team-shared items, keeps the receipts and the cost split, and makes sure the team's parts box comes to every session |
 | **Recorder** | Writes down results, takes photos for the journal |
 | **Timekeeper** | Watches the clock and gives 5-minute warnings |
 | **Speaker** | Shares the team's result with the room |
 
 Write the week's roles on the board at the start of every Wednesday.
 
-### 3.2 What every student keeps
+### 3.2 Materials: students source them
+
+The program does **not** supply kits or materials. Students find and buy what they need themselves, guided by the facilitator. This is deliberate: turning a plan into a shopping list, finding parts, comparing prices and staying within a budget are real skills, and they link straight to the Finance track (budgets, price and cost) and to Geo3 (where things come from).
+
+**How it works:**
+
+- **Every Saturday, share next week's shopping list** (the session's *Materials* section, split into *each student* and *each team*). Point out what is usually already at home.
+- **Individual items** (notebook, pot, seeds, eggs, a banana) are bought by each student.
+- **Team-shared items** (breadboard parts, the robot chassis, Arduino, sensors) are bought once per team; the Materials role records each member's share. Equal shares by default.
+- **Compare two sources** for anything that costs more than a snack: a local shop, a market (electronics markets are often far cheaper), or online. Teams note both prices in their notebook.
+- **Keep every receipt** in the notebook. At the end, each student can say what their materials cost in total. This feeds their Finance wall report.
+- **Plan ahead for slow items.** Online electronics can take a week or more to arrive: share the full mechatronics list in week 1 so teams can order early.
+- **Safety-sensitive items** (rubbing alcohol for S4, a craft knife for S2) are bought by a parent and handled only by the facilitator in class.
+- **Never let cost exclude anyone.** Encourage reuse (cartons, jars, old containers as pots), sharing within teams, and borrowing. If a family can't afford an item, the facilitator quietly helps the team find a cheaper or shared option.
+
+### 3.3 What every student keeps
 
 - **A notebook** (the "Kutuhalam notebook") for everything: budgets, charts, sketches, reflections.
 - **A plant** in a pot, with a label.
@@ -147,26 +163,27 @@ The Grow track runs every week through the Wednesday plant check (10 min), with 
 
 ## 6. Teaching principles
 
-1. **Hands first, words second.** Start every session with something to touch, try or argue about. Explain after students have a reason to care.
-2. **Name the thinking tool.** Write it on the board at the start of every session, and ask at the end: *"Where else could you use this?"*
-3. **Ask, don't tell.** When a team is stuck, ask a question (*"What did you expect? What happened instead? What's one thing you could change?"*) before you give an answer.
-4. **Failure is data.** A broken egg or a robot that drives off the table is a result. Ask what it tells us.
-5. **Everyone touches the work.** The Lead role exists to make sure the confident student doesn't do everything.
-6. **Connect to school, warmly.** Point out textbook links. Never put school down.
-7. **Real numbers only.** Use prices from students' own families, current published rates and real measurements. Never invent data to make a point.
-8. **Language is flexible.** Explaining in Telugu, English or a mix is fine. Key terms should be written in English on the board, with Telugu alongside where useful.
+1. **Sourcing is learning.** Students find and buy their own materials; that is part of the curriculum, not a chore before it (see §3.2).
+2. **Hands first, words second.** Start every session with something to touch, try or argue about. Explain after students have a reason to care.
+3. **Name the thinking tool.** Write it on the board at the start of every session, and ask at the end: *"Where else could you use this?"*
+4. **Ask, don't tell.** When a team is stuck, ask a question (*"What did you expect? What happened instead? What's one thing you could change?"*) before you give an answer.
+5. **Failure is data.** A broken egg or a robot that drives off the table is a result. Ask what it tells us.
+6. **Everyone touches the work.** The Lead role exists to make sure the confident student doesn't do everything.
+7. **Connect to school, warmly.** Point out textbook links. Never put school down.
+8. **Real numbers only.** Use prices from students' own families, current published rates and real measurements. Never invent data to make a point.
+9. **Language is flexible.** Explaining in Telugu, English or a mix is fine. Key terms should be written in English on the board, with Telugu alongside where useful.
 
 ---
 
 ## 7. Safety and wellbeing
 
-- **Electronics:** low voltage only (batteries, USB). No mains wiring at any point. Batteries are checked out and returned by the Materials role. Never short a battery directly with a wire; it gets hot. Rechargeable lithium cells, if used, stay with the facilitator.
+- **Electronics:** low voltage only (batteries, USB). No mains wiring at any point. Never short a battery directly with a wire; it gets hot. Use AA cells in holders; avoid loose lithium (18650-type) cells.
 - **Lab:** hot water, alcohol and cutting are handled by an adult or under direct supervision. No bleach, drain cleaner or other strong household chemicals. Safety glasses for the chemistry and DNA sessions.
 - **Heights:** egg drops happen from behind a railing with an adult present. Nobody leans over.
 - **Plants:** wash hands after handling soil and compost.
 - **Allergies:** ask parents at registration about food and plant allergies (the banana, red cabbage and harvest sessions involve food).
 - **Photos:** get written parental consent before any photo of a student is shared outside the class.
-- **Money activities:** all money in games and portfolios is pretend. Students never transfer real money, open accounts or share any real financial details in class.
+- **Money activities:** all money in games and portfolios is pretend. Students never transfer real money, open accounts or share any real financial details in class. Real money is spent only on materials, by students and families, outside class.
 
 ---
 
@@ -175,7 +192,7 @@ The Grow track runs every week through the Wednesday plant check (10 min), with 
 - **Class 8:** keep everything; in F4 work with simple interest and doubling (skip the EMI formula), and give more scaffolding in M5 (pre-written code that students only modify).
 - **Smaller groups:** with 10–15 students, use teams of 3–4 and give each student more hands-on time in the electronics sessions.
 - **Different city:** replace Vijayawada and the Krishna delta (Geo2) with your own river and region; replace the estimation puzzle with your own city.
-- **No electronics budget:** M1–M3 can run on very cheap parts. M4–M6 (the robot) are the most expensive; a simpler alternative is a "bristlebot" or a hand-built car with a switch, but the line follower is the real highlight, so cut elsewhere first.
+- **Tight budgets:** M1–M3 can run on very cheap parts. M4–M6 (the robot) are the most expensive; a simpler alternative is a "bristlebot" or a hand-built car with a switch, but the line follower is the real highlight, so cut elsewhere first.
 - **Fewer weeks:** keep Finance and Grow complete; drop one geography and one science session.
 
 Pull requests, translations (especially Telugu) and reports of what worked in your classroom are very welcome.

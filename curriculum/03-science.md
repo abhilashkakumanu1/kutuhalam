@@ -136,7 +136,7 @@
 - prepare an onion-skin slide and see plant cells,
 - describe the relationship between cells, nuclei and DNA.
 
-**Materials (per team):** a ripe banana, a zip-lock bag, ½ teaspoon salt, 1 teaspoon dish soap, ½ cup warm water, a coffee filter or a piece of clean cloth over a cup, a clear narrow glass or test tube, **ice-cold rubbing alcohol (70% or higher isopropyl, from a pharmacy, kept in the freezer or on ice; adult pours)**, a wooden skewer or toothpick. For microscopy: an onion, tweezers, glass slides and cover slips (or clear plastic and tape), a drop of tincture of iodine (optional stain), and a clip-on phone macro/microscope lens (or a water-drop lens on a smartphone camera).
+**Materials (per team):** a ripe banana, a zip-lock bag, ½ teaspoon salt, 1 teaspoon dish soap, ½ cup warm water, a coffee filter or a piece of clean cloth over a cup, a clear narrow glass or test tube, **ice-cold rubbing alcohol (70% or higher isopropyl, from a pharmacy, bought by a parent, kept in the freezer or on ice; only the facilitator pours)**, a wooden skewer or toothpick. For microscopy: an onion, tweezers, glass slides and cover slips (or clear plastic and tape), a drop of tincture of iodine (optional stain), and a clip-on phone macro/microscope lens (or a water-drop lens on a smartphone camera).
 
 **Plan:**
 

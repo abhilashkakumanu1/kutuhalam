@@ -16,6 +16,8 @@
 
 **Safety:** batteries and USB only, never mains. Never connect a battery's + and − directly with a wire. If anything gets hot, disconnect the battery and call the facilitator.
 
+**Buying the parts:** students and teams source everything on this track themselves (see Overview §3.2). Share the full parts list in **week 1** so teams can compare a local electronics market with online shops and order early; delivery can take a week. One team member keeps the team's parts box and brings it to every session.
+
 **Power for M1–M3:** a breadboard power module (MB102 type) set to **5 V**, fed by a 9 V battery or a USB power bank. All values below assume 5 V.
 
 ---
@@ -46,7 +48,7 @@
 | 20–35 | **Light an LED.** 5 V rail → 220 Ω → LED long leg (+) → LED short leg (−) → ground rail. Then flip the LED: it doesn't light (one-way device). Then swap 220 Ω for 1 kΩ: dimmer. Why? |
 | 35–45 | **Ohm's law.** Work the 200 Ω calculation together. Ask what would happen with no resistor (too much current: the LED can burn out). |
 | 45–65 | **Series vs parallel.** Build two LEDs in a chain with one resistor (series): both dim, and removing one turns both off. Then build two LEDs, each with its own resistor, side by side across the rails (parallel): both bright, and they work independently. Ask: *How is your house wired? How do you know?* (Parallel: switching off one light doesn't turn off the fan.) |
-| 65–75 | **Close.** Each team shows its parallel circuit and explains it in one sentence. Thinking tool on the board. Materials role checks the kit back in. |
+| 65–75 | **Close.** Each team shows its parallel circuit and explains it in one sentence. Thinking tool on the board. Materials role checks every part is back in the team's parts box. |
 
 **Watch out for:** LEDs in backwards; wires in the same row as each other but not the component; the power module's jumper set to 3.3 V instead of 5 V.
 
@@ -182,7 +184,7 @@
 - change numbers in code and predict the effect,
 - wire and run a two-sensor line follower.
 
-**Materials (per team):** the M4 chassis, an Arduino Uno with USB cable, two IR line-sensor modules (TCRT5000 type, with digital OUT), jumper wires, **one laptop per team with the Arduino IDE already installed and tested** (program-provided). The track: white chart paper or a white flex banner with a loop of black electrical tape about 3–4 cm wide (two strips side by side), with gentle curves.
+**Materials (per team):** the M4 chassis, an Arduino Uno with USB cable, two IR line-sensor modules (TCRT5000 type, with digital OUT), jumper wires, **one laptop per team** (brought by one team member's family, with the free Arduino IDE installed and tested at home before the session). The track: white chart paper or a white flex banner with a loop of black electrical tape about 3–4 cm wide (two strips side by side), with gentle curves.
 
 **Wiring:**
 

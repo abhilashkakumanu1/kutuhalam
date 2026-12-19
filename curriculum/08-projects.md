@@ -33,7 +33,7 @@ See the Grow chapter. **Look-fors:** weekly entries with real measurements, a gr
 
 **What it is:** a two-page report for the Finance wall.
 
-- **Page 1 · My budget:** the budget from F2 with a savings goal, what changed after the surprise expense, and (optional) a week of tracked spending compared with the plan.
+- **Page 1 · My budget:** the budget from F2 with a savings goal, what changed after the surprise expense, and **what my Kutuhalam materials actually cost** (from my receipts and my share of team items), including one thing I found cheaper by comparing sources.
 - **Page 2 · My paper portfolio:** starting allocation of the virtual ₹1 lakh with reasons; a table of weekly values from week 8 to week 12; a small line chart; and three sentences: *What went up or down and why (as far as I can tell). What I'd change. What four weeks can and can't tell you about investing.*
 
 **Look-fors:** budget totals add up; the savings goal is specific (amount + date); portfolio choices have reasons; the reflection recognises that short-term results are mostly luck and noise.
@@ -44,7 +44,7 @@ See the Grow chapter. **Look-fors:** weekly entries with real measurements, a gr
 
 **The stall must show:** the product, the price, the costs (fixed and variable), the break-even number, and (after selling) actual sales and profit or loss. Also display the Geo3 supply-chain poster for the team's materials.
 
-**Look-fors:** every rupee of seed money is accounted for; the price was chosen with a reason; the team can explain what they would change if they ran it again. Making a loss is fine if the team understands why.
+**Look-fors:** every rupee of the team's seed money is accounted for; the price was chosen with a reason; the team can explain what they would change if they ran it again. Making a loss is fine if the team understands why.
 
 ## 5. Science exhibit (team)
 

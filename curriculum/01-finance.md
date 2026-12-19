@@ -97,6 +97,8 @@ Finance is the pivot of the program because its ideas show up in every other tra
 
 **Take-home (optional, no pressure):** track what you actually spend for one week and compare it with your budget.
 
+**Real-life link:** from this week, every material students buy for Kutuhalam is a real budgeting exercise. Ask them to add a *Kutuhalam materials* line to their budget and keep receipts in their notebook.
+
 **Evidence of learning:** each student's budget page with a savings goal; this is the first page of their Finance wall report.
 
 ---
@@ -267,7 +269,7 @@ Finance is the pivot of the program because its ideas show up in every other tra
 | 25–70 | **Plan your mini-business.** Each team chooses one product to make and sell at demo day. Good options: microgreens from their own crops, bookmarks, greeting cards, small plants in reused pots, snacks (only if allowed by the venue), simple crafts. The plan covers: product, customer (parents at demo day), how it's made and by whom, list of costs (fixed and variable), price, break-even quantity, target sales, and what happens to any profit. |
 | 70–80 | **Pitch round.** Each team gives a 1-minute pitch. Others give Glow & Grow. |
 
-**Seed money:** each team receives a small, equal seed amount from the program (organisers set the figure) and must keep a written record of every rupee. After demo day, teams repay the seed money first and then decide together what to do with any profit (reinvest, share, or donate). Teams present their final numbers on the demo-day stall.
+**Seed money:** each team member puts in a small, equal amount (agreed with parents beforehand), and the team keeps a written record of every rupee. After demo day, teams repay each member's contribution first and then decide together what to do with any profit (reinvest, share, or donate). Teams present their final numbers on the demo-day stall.
 
 **Questions to ask:**
 

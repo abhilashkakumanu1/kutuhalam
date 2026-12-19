@@ -55,7 +55,7 @@
 
 ## After demo day
 
-- **Teams settle their accounts:** repay the seed money, count profit or loss, and agree what to do with any profit.
+- **Teams settle their accounts:** repay each member's contribution, count profit or loss, and agree what to do with any profit.
 - **Students take home:** their plant, notebook, journal, reports, book reflections, crystal and periscope.
 - **Feedback:** a short, anonymous form for students and parents: what to keep, what to change.
 - **Facilitators:** note what to improve in this curriculum and, if you can, share it back (see the README).

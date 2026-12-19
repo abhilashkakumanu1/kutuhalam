@@ -95,7 +95,7 @@ h1 { font-family: Bricolage; font-weight: 800; font-size: 62pt; line-height: .95
 .qr .code { width: 46mm; height: 46mm; margin: 0 auto; }
 .qr .code svg { width: 100%; height: 100%; display: block; }
 .qr .scan { font-family: Bricolage; font-weight: 800; font-size: 14pt; margin-top: 2.5mm; background: #e2552d; color: #fff; border-radius: 99px; padding: 1mm 0; }
-.qr .url { font-size: 8.2pt; font-weight: 700; margin-top: 1.8mm; word-break: break-all; }
+.qr .url { font-size: 7.6pt; font-weight: 700; margin-top: 1.8mm; white-space: nowrap; letter-spacing: -.1pt; }
 </style></head><body>
 <div class="sheet">
   <div class="art">
@@ -120,13 +120,13 @@ h1 { font-family: Bricolage; font-weight: 800; font-size: 62pt; line-height: .95
     <div><small>Length</small><strong>3 months</strong><em>12 weeks · ~42 hrs</em></div>
     <div><small>When</small><strong>Wed + Sat</strong><em>1.5 hrs + 2 hrs</em></div>
     <div><small>Batch</small><strong>25–30</strong><em>teams of 5</em></div>
-    <div><small>Includes</small><strong>All kits</strong><em>materials, seeds, pots</em></div>
+    <div><small>Materials</small><strong>Self-sourced</strong><em>finding them is part of it</em></div>
   </div>
   <div class="bottom">
     <div class="promise">
       <div class="big">No marks. No exams.<br><span>Made to sit beside school.</span></div>
       <p>Students build, grow, explain and present real projects: a robot, a crop, a mini-business, a science exhibit.</p>
-      <p class="fee">Fee: ₹5,000–10,000 for the full program, everything included. Final fee announced with the first batch.</p>
+      <p class="fee">Fee: ₹5,000–10,000 (final fee with the first batch). Materials bought separately, with weekly guidance.</p>
     </div>
     <div class="qr">
       <div class="code">${qrSvg}</div>

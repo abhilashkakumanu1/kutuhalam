@@ -250,7 +250,9 @@ export const rituals = {
 export const format = {
   fee: "₹5,000 – 10,000",
   feeNote: "for the full program. The final fee will be announced with the first batch.",
-  includes: ["All kits and electronics", "Materials for every experiment", "Seeds, soil and pots"],
+  covers: ["All 24 sessions, taught in person", "A shopping list and buying guidance every week", "Demo day with parents", "The full curriculum, free and open"],
+  materialsNote:
+    "Materials are not included. Students find and buy what they need themselves, with a short list from us a week ahead. Many items are already at home, and bigger things like the robot parts are shared by a team of five, so the cost is split. Sourcing, comparing prices and sticking to a budget are part of the learning.",
   details: [
     { k: "Duration", v: "3 months (12 weeks), ~42 hours" },
     { k: "Wednesday", v: "1.5 hours" },
@@ -277,8 +279,12 @@ export const faq = [
     a: "It's just Wednesday (1.5 hours) and Saturday (2 hours), with no homework load.",
   },
   {
-    q: "Does my child need a laptop or a kit?",
-    a: "No. Everything is provided: all kits, materials, seeds and pots.",
+    q: "Do we need to buy materials?",
+    a: "Yes, and finding them is part of the learning. Each week we share a short shopping list in advance. Many items are already at home (newspaper, a banana, a pot). Bigger things like the robot parts are bought and shared by a team of five, so the cost is split. Students compare prices, keep receipts and stay within a budget, with our guidance.",
+  },
+  {
+    q: "Does my child need a laptop?",
+    a: "Not personally. For the two coding sessions, each team of five needs one laptop, usually brought by one family in the team.",
   },
   {
     q: "Why is finance the main track?",

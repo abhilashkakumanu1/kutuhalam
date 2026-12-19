@@ -450,14 +450,15 @@ function Rituals() {
 function Fee() {
   return (
     <Section id="fee" labelledBy="fee-h">
-      <SectionHead id="fee-h" kicker="Format & fee" title="Simple, and everything included" />
+      <SectionHead id="fee-h" kicker="Format & fee" title="Simple and transparent" />
       <div className="grid gap-6 md:grid-cols-[1fr_1.2fr]">
         <div className="sticker rotate-[-1deg] rounded-3xl bg-turmeric p-6 md:p-8">
           <p className="font-bold tracking-widest uppercase">Full program</p>
           <p className="mt-2 font-heading text-5xl font-extrabold md:text-6xl">{format.fee}</p>
           <p className="mt-3 text-lg">{format.feeNote}</p>
+          <p className="mt-5 font-bold tracking-widest uppercase">The fee covers</p>
           <ul className="mt-6 grid gap-2">
-            {format.includes.map((x) => (
+            {format.covers.map((x) => (
               <li key={x} className="flex items-center gap-2 font-semibold">
                 <span aria-hidden className="flex size-6 items-center justify-center rounded-full border-2 border-ink bg-white text-sm">
                   ✓
@@ -467,6 +468,7 @@ function Fee() {
             ))}
           </ul>
         </div>
+        <div className="grid gap-6">
         <dl className="sticker grid rounded-3xl bg-white sm:grid-cols-2">
           {format.details.map((d, i) => (
             <div key={d.k} className={cn("border-ink p-5", i > 0 && "border-t-2", i === 1 && "sm:border-t-0", i % 2 === 1 && "sm:border-l-2")}>
@@ -475,6 +477,11 @@ function Fee() {
             </div>
           ))}
         </dl>
+        <div className="sticker-sm rounded-3xl bg-[#dcf1e2] p-5 md:p-6">
+          <p className="font-heading text-xl font-extrabold">Materials: students source them</p>
+          <p className="mt-2">{format.materialsNote}</p>
+        </div>
+        </div>
       </div>
     </Section>
   );
