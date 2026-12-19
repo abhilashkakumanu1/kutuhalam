@@ -1,0 +1,183 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/nunito";
+/* Telugu: only the telugu subset (unicode-range), so it downloads only when Telugu text renders */
+@import "@fontsource/noto-sans-telugu/telugu-700.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Nunito Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Nunito Variable", sans-serif;
+  --font-telugu: "Noto Sans Telugu", sans-serif;
+
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-turmeric: var(--turmeric);
+  --color-chilli: var(--chilli);
+  --color-leaf: var(--leaf);
+  --color-peacock: var(--peacock);
+  --color-indigo: var(--indigo);
+  --color-sky: var(--sky);
+  --color-clay: var(--clay);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+:root {
+  --paper: #fff6e6;
+  --ink: #1f1a2e;
+  --turmeric: #f6b40e;
+  --chilli: #e2552d;
+  --leaf: #2f8f4e;
+  --peacock: #0e7c86;
+  --indigo: #4b3fa8;
+  --sky: #cfe8f3;
+  --clay: #f3d9c4;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #ffffff;
+  --secondary: var(--turmeric);
+  --secondary-foreground: var(--ink);
+  --muted: #f7ead2;
+  --muted-foreground: #5b5468;
+  --accent: #ffe7a3;
+  --accent-foreground: var(--ink);
+  --destructive: #c0341a;
+  --border: var(--ink);
+  --input: var(--ink);
+  --ring: var(--indigo);
+  --radius: 0.9rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--indigo);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* chunky "sticker" look: ink border + offset shadow */
+  .sticker {
+    border: 2.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--ink);
+  }
+  .sticker-sm {
+    border: 2px solid var(--ink);
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .press {
+    transition: transform 120ms ease, box-shadow 120ms ease;
+  }
+  .press:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 var(--ink);
+  }
+  .press:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--ink);
+  }
+  .dotgrid {
+    background-image: radial-gradient(rgb(31 26 46 / 0.13) 1.2px, transparent 1.2px);
+    background-size: 20px 20px;
+  }
+  .scribble {
+    background-image: linear-gradient(transparent 62%, var(--turmeric) 62%, var(--turmeric) 90%, transparent 90%);
+    padding: 0 0.1em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .telugu {
+    font-family: var(--font-telugu);
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+.animate-wobble {
+  animation: wobble 5s ease-in-out infinite;
+}
+@keyframes sprout {
+  from {
+    transform: scaleY(0.2);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}

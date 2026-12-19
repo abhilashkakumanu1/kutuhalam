@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1f1a2e" fill-opacity=".13"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#fff6e6"/>
+  <rect width="1200" height="630" fill="url(#d)"/>
+  <g stroke="#1f1a2e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <!-- turmeric card -->
+    <rect x="890" y="120" width="260" height="390" rx="44" fill="#1f1a2e" transform="rotate(4 1020 315) translate(10 10)"/>
+    <rect x="890" y="120" width="260" height="390" rx="44" fill="#f6b40e" transform="rotate(4 1020 315)"/>
+    <!-- coin -->
+    <g transform="translate(905 140) scale(1.8)"><circle cx="32" cy="32" r="22" fill="#fff"/><circle cx="32" cy="32" r="16"/><path d="M25 24h14M25 30h14M27 24c8 0 8 12 0 12h-2l12 10"/></g>
+    <!-- sprout -->
+    <g transform="translate(1020 320) scale(1.9)"><path d="M16 40h32l-4 18H20z" fill="#e2552d"/><path d="M14 40h36M32 40V22"/><path d="M32 28c-10 0-14-6-14-12 8 0 14 4 14 12z" fill="#2f8f4e"/><path d="M32 24c0-8 6-12 14-12 0 7-5 12-14 12z" fill="#57b26f"/></g>
+    <!-- flask -->
+    <g transform="translate(905 330) scale(1.8)"><path d="M25 8h14M27 8v16L13 50a4 4 0 0 0 4 6h30a4 4 0 0 0 4-6L37 24V8" fill="#fff"/><path d="M19 40h26l6 10a4 4 0 0 1-4 6H17a4 4 0 0 1-4-6z" fill="#0e7c86"/></g>
+    <!-- gear -->
+    <g transform="translate(1025 150) scale(1.7)"><path d="M29 6h6l1 7 5 2 6-4 4 4-4 6 2 5 7 1v6l-7 1-2 5 4 6-4 4-6-4-5 2-1 7h-6l-1-7-5-2-6 4-4-4 4-6-2-5-7-1v-6l7-1 2-5-4-6 4-4 6 4 5-2z" fill="#e2552d"/><circle cx="32" cy="32" r="8" fill="#fff6e6"/></g>
+  </g>
+  <text x="80" y="250" font-family="Avenir Next" font-weight="800" font-size="128" fill="#1f1a2e" letter-spacing="-3">Kutuhalam</text>
+  <text x="84" y="330" font-family="Kohinoor Telugu" font-weight="700" font-size="56" fill="#e2552d">కుతూహలం</text>
+  <text x="400" y="326" font-family="Avenir Next" font-weight="500" font-size="34" fill="#5b5468">“curiosity”</text>
+  <rect x="80" y="388" width="785" height="24" fill="#f6b40e"/>
+  <text x="84" y="405" font-family="Avenir Next" font-weight="700" font-size="40" fill="#1f1a2e">Mental models for a well-rounded mind.</text>
+  <text x="84" y="500" font-family="Avenir Next" font-weight="600" font-size="30" fill="#1f1a2e">12-week boot camp · Class 9 &amp; 10 · Vijayawada</text>
+  <text x="84" y="548" font-family="Avenir Next" font-weight="500" font-size="28" fill="#5b5468">Finance · Robotics · Science · Math · Maps · Farming</text>
+</svg>
