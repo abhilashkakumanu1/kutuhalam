@@ -22,6 +22,8 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
 ## Poster
 `npm run poster` renders `poster/kutuhalam-poster-a4.pdf` (print at A4 or A3, it's vector) and `poster/kutuhalam-poster.png` (for WhatsApp). The QR code points to the live site. Edit text in `scripts/build-poster.mjs`.
 
+To print: [A4 PDF](https://github.com/abhilashkakumanu1/kutuhalam/raw/main/poster/kutuhalam-poster-a4.pdf) · [PNG for WhatsApp](https://github.com/abhilashkakumanu1/kutuhalam/raw/main/poster/kutuhalam-poster.png). The poster is deliberately not served by the website.
+
 ## Run / build
 ```bash
 npm install
