@@ -105,7 +105,7 @@ h1 { font-family: Bricolage; font-weight: 800; font-size: 62pt; line-height: .95
     <div class="i" style="left:2mm;bottom:0;transform:rotate(6deg)">${icons.flask}</div>
     <div class="i" style="right:0;bottom:0">${icons.sprout}</div>
   </div>
-  <div class="badge">Class 9 &amp; 10 · Vijayawada · In person</div>
+  <div class="badge">Class 8–10 · Vijayawada · In person</div>
   <h1>Kutuhalam</h1>
   <div class="te"><b>కుతూహలం</b>Telugu for “curiosity”</div>
   <div class="tag"><span>Mental models for a</span><br><span>well-rounded mind.</span></div>

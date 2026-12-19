@@ -102,7 +102,7 @@ input[type=checkbox] { margin-right: 4pt; }
   <div style="margin-top:16pt"><span class="tag">Mental models for a well-rounded mind.</span></div>
   <div class="meta">
     <strong>Open curriculum</strong>: the full teaching document<br>
-    3 months · 12 weeks · ~42 hours · Class 9 &amp; 10 (adaptable for Class 8)<br>
+    3 months · 12 weeks · ~42 hours · Class 8–10<br>
     Finance · Mechatronics · Science · Math · Geography · Grow · Reading · Speaking
   </div>
   <div class="lic">

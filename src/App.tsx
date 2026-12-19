@@ -121,7 +121,7 @@ function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.15fr_1fr]">
         <div>
           <Badge className="sticker-sm mb-5 h-auto rounded-full bg-leaf px-3 py-1 text-sm text-white">
-            Vijayawada · In person · Class 9 & 10
+            Vijayawada · In person · Class 8–10
           </Badge>
           <h1 className="text-6xl font-extrabold md:text-8xl">{site.name}</h1>
           <p className="mt-3 flex flex-wrap items-baseline gap-x-3 text-xl md:text-2xl">

@@ -55,7 +55,7 @@ By the end of the 12 weeks, every student should be able to:
 
 | | |
 |---|---|
-| **Students** | Class 9 and 10 (ages ~14–16). The material also works for Class 8 with small adjustments (see §8). |
+| **Students** | Class 8, 9 and 10 (ages ~13–16), mixed in the same batch. See §8 for small adjustments that help younger students. |
 | **Batch size** | 25–30 students |
 | **Teams** | 5 or 6 teams of 5. Teams stay the same for all 12 weeks. |
 | **Duration** | 3 months: 12 weeks, 2 sessions a week, about 42 hours in total |
@@ -189,7 +189,7 @@ The Grow track runs every week through the Wednesday plant check (10 min), with 
 
 ## 8. Adapting this curriculum
 
-- **Class 8:** keep everything; in F4 work with simple interest and doubling (skip the EMI formula), and give more scaffolding in M5 (pre-written code that students only modify).
+- **Class 8 students:** everything works as written. In F4, younger students can stick to simple interest and doubling while others try the EMI formula; in M5, give them the pre-written code to modify rather than type. Mix classes within teams so older students can help.
 - **Smaller groups:** with 10–15 students, use teams of 3–4 and give each student more hands-on time in the electronics sessions.
 - **Different city:** replace Vijayawada and the Krishna delta (Geo2) with your own river and region; replace the estimation puzzle with your own city.
 - **Tight budgets:** M1–M3 can run on very cheap parts. M4–M6 (the robot) are the most expensive; a simpler alternative is a "bristlebot" or a hand-built car with a switch, but the line follower is the real highlight, so cut elsewhere first.

@@ -106,7 +106,7 @@ An open discussion about something happening around the students. There's no rig
 
 **Brief for the guest** (send in advance):
 
-- The audience: 25–30 students, Class 9–10, curious and practical.
+- The audience: 25–30 students, Class 8–10, curious and practical.
 - Please tell your story rather than give a lecture; real examples and mistakes are most valuable.
 - No selling of products, courses or services.
 - Keep it simple and avoid jargon; the students will have prepared questions.

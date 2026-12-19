@@ -29,12 +29,12 @@ export const site = {
   meaning: "curiosity",
   tagline: "Mental models for a well-rounded mind.",
   intro:
-    "A 3-month (12-week), in-person boot camp in Vijayawada where Class 9 and 10 students learn thinking tools from money, engineering, science, math, geography, farming, reading and speaking, and learn to use them across subjects.",
+    "A 3-month (12-week), in-person boot camp in Vijayawada where Class 8, 9 and 10 students learn thinking tools from money, engineering, science, math, geography, farming, reading and speaking, and learn to use them across subjects.",
   url: "https://kutuhalam.abhilashkakumanu.com",
 };
 
 export const keyFacts = [
-  { label: "Who", value: "Class 9 & 10", note: "ages ~14–16" },
+  { label: "Who", value: "Class 8–10", note: "ages ~13–16" },
   { label: "Length", value: "3 months", note: "12 weeks · ≈ 42 hours" },
   { label: "When", value: "Wed + Sat", note: "1.5 h + 2 h" },
   { label: "Where", value: "Vijayawada", note: "in person, venue TBA" },
@@ -258,7 +258,7 @@ export const format = {
     { k: "Wednesday", v: "1.5 hours" },
     { k: "Saturday", v: "2 hours" },
     { k: "Batch", v: "25–30 students, teams of 5" },
-    { k: "For", v: "Class 9 and 10" },
+    { k: "For", v: "Class 8, 9 and 10" },
     { k: "Venue", v: "Vijayawada (to be announced)" },
   ],
 };
@@ -304,4 +304,4 @@ export const faq = [
   },
 ];
 
-export const classOptions = ["Class 9", "Class 10"];
+export const classOptions = ["Class 8", "Class 9", "Class 10"];
