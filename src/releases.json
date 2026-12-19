@@ -1,9 +1,28 @@
 {
   "docsHost": "https://docs.kutuhalam.abhilashkakumanu.com",
   "documents": {
-    "curriculum": { "file": "curriculum.pdf", "title": "Curriculum" },
-    "student": { "file": "student-notes.pdf", "title": "Student notes" },
-    "teacher": { "file": "teacher-edition.pdf", "title": "Teacher edition" }
+    "curriculum": {
+      "file": "curriculum.pdf",
+      "title": "Curriculum"
+    },
+    "student": {
+      "file": "student-notes.pdf",
+      "title": "Student notes"
+    },
+    "teacher": {
+      "file": "teacher-edition.pdf",
+      "title": "Teacher edition"
+    }
   },
-  "releases": []
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-19",
+      "commit": "f3890a7",
+      "summary": "First versioned release: the full curriculum, with session plans for all 12 weeks.",
+      "files": {
+        "curriculum": "curriculum.pdf"
+      }
+    }
+  ]
 }
