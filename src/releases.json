@@ -1,0 +1,9 @@
+{
+  "docsHost": "https://docs.kutuhalam.abhilashkakumanu.com",
+  "documents": {
+    "curriculum": { "file": "curriculum.pdf", "title": "Curriculum" },
+    "student": { "file": "student-notes.pdf", "title": "Student notes" },
+    "teacher": { "file": "teacher-edition.pdf", "title": "Teacher edition" }
+  },
+  "releases": []
+}

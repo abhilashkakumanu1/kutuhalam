@@ -10,7 +10,11 @@ import { cn } from "@/lib/utils";
 import {
   WHATSAPP_NUMBER,
   contact,
-  CURRICULUM_PDF,
+  CHANGELOG_URL,
+  docUrl,
+  documents,
+  latestRelease,
+  releases,
   REPO_URL,
   openCurriculum,
   demoDay,
@@ -531,12 +535,14 @@ function OpenCurriculum() {
             sub={openCurriculum.body}
           />
           <div className="flex flex-wrap items-center gap-4">
-            <a
-              href={CURRICULUM_PDF}
-              className="sticker press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 font-heading text-lg font-bold text-white"
-            >
-              Download curriculum (PDF)
-            </a>
+            {latestRelease?.files.curriculum && (
+              <a
+                href={docUrl("curriculum")}
+                className="sticker press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 font-heading text-lg font-bold text-white"
+              >
+                Download curriculum (PDF)
+              </a>
+            )}
             {REPO_URL && (
               <a href={REPO_URL} className="inline-flex min-h-12 items-center px-2 font-bold underline decoration-2 underline-offset-4">
                 Source on GitHub
@@ -560,7 +566,77 @@ function OpenCurriculum() {
           </ul>
         </div>
       </div>
+      <Documents />
     </Section>
+  );
+}
+
+const fmtDate = (d: string) =>
+  new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+function Documents() {
+  return (
+    <div className="mt-12">
+      <ul className="grid gap-4 md:grid-cols-3">
+        {documents.map((d) => {
+          const ready = Boolean(latestRelease?.files[d.key]);
+          return (
+            <li key={d.key} className="sticker flex flex-col rounded-2xl bg-paper p-5">
+              <span className="text-xs font-bold tracking-widest text-chilli uppercase">{d.who}</span>
+              <h3 className="mt-1 font-heading text-xl font-extrabold">{d.title}</h3>
+              <p className="mt-2 flex-1 text-sm text-ink/80">{d.desc}</p>
+              {ready ? (
+                <a
+                  href={docUrl(d.key)}
+                  className="press mt-4 inline-flex min-h-11 items-center justify-center rounded-full border-2 border-ink bg-turmeric px-5 font-heading font-bold"
+                >
+                  Open PDF
+                </a>
+              ) : (
+                <span className="mt-4 inline-flex min-h-11 items-center justify-center rounded-full border-2 border-dashed border-ink/40 px-5 text-sm font-bold text-ink/60">
+                  Coming soon · in review
+                </span>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      {latestRelease && (
+        <div className="mt-5 text-sm">
+          <p className="text-muted-foreground">
+            Latest: <strong className="text-ink">v{latestRelease.version}</strong> · {fmtDate(latestRelease.date)} ·{" "}
+            <a href={CHANGELOG_URL} className="inline-flex min-h-11 items-center font-bold text-ink underline decoration-2 underline-offset-4">
+              What changed
+            </a>
+          </p>
+          <details className="mt-1 max-w-2xl">
+            <summary className="inline-flex min-h-11 cursor-pointer items-center font-bold">All versions</summary>
+            <p className="mb-3 text-muted-foreground">
+              Every version stays online at its own link, so you can always find the one you taught from.
+            </p>
+            <ul className="grid gap-2">
+              {releases.map((r) => (
+                <li key={r.version} className="rounded-xl border-2 border-ink/15 bg-white p-3">
+                  <p>
+                    <strong>v{r.version}</strong> <span className="text-muted-foreground">· {fmtDate(r.date)}</span>
+                  </p>
+                  <p className="text-ink/80">{r.summary}</p>
+                  <p className="mt-1 flex flex-wrap gap-x-4">
+                    {documents
+                      .filter((d) => r.files[d.key])
+                      .map((d) => (
+                        <a key={d.key} href={docUrl(d.key, `v${r.version}`)} className="inline-flex min-h-11 items-center font-bold underline decoration-2 underline-offset-4">
+                          {d.title}
+                        </a>
+                      ))}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -644,7 +720,7 @@ function Footer() {
         <div className="text-white/75 md:text-right">
           <p>In person in Vijayawada · © {new Date().getFullYear()}</p>
           <p>
-            <a href={CURRICULUM_PDF} className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-white">
+            <a href={docUrl("curriculum")} className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-white">
               Open curriculum (PDF)
             </a>
             {REPO_URL && (

@@ -15,8 +15,39 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
   ```
 
 ## Open curriculum
-- Source: Markdown in `curriculum/` (CC BY-SA 4.0). Readable directly on GitHub.
-- PDF: `npm run curriculum` renders `public/kutuhalam-curriculum.pdf` with headless Chrome (set `CHROME_PATH` if needed). Run it locally after editing and commit the PDF; Cloudflare's build doesn't need Chrome.
+- Source: Markdown in `curriculum/` (CC BY-SA 4.0), readable directly on GitHub.
+  - `curriculum/00–10-*.md`: the curriculum (session plans).
+  - `curriculum/notes/<SESSION>-<slug>.md`: class notes per session (e.g. `F4-interest.md`). Teacher-only parts go inside `<div class="teacher"> … </div>`. Charts live in `curriculum/notes/diagrams/`.
+- Three PDFs, built with headless Chrome (set `CHROME_PATH` if needed):
+  - **Curriculum** (`curriculum.pdf`)
+  - **Student notes** (`student-notes.pdf`): notes without the teacher blocks
+  - **Teacher edition** (`teacher-edition.pdf`): notes + teacher blocks + each session's plan
+- Preview locally: `npm run docs` → `dist-docs/` (not committed, stamped "dev build").
+
+### Versions (like Docker image tags)
+
+| Link | Points to |
+|---|---|
+| `/docs/v1.2.0/<file>` | that exact release, permanent |
+| `/docs/v1.2/<file>` | newest 1.2.x |
+| `/docs/v1/<file>` | newest 1.x.x |
+| `/docs/latest/<file>` | newest release (the website links here) |
+| `/curriculum.pdf`, `/student-notes.pdf`, `/teacher-edition.pdf` | short links to latest |
+
+Files live in the R2 bucket `kutuhalam-docs` (served at `docs.kutuhalam.abhilashkakumanu.com/v<version>/<file>`), uploaded once and never overwritten. The tags are redirects generated at build time from `src/releases.json` (`scripts/gen-redirects.mjs` → `public/_redirects`), so moving `latest` costs nothing.
+
+Version numbers: **major** for a new program edition or restructure, **minor** for added content (new notes, new sessions), **patch** for fixes (typos, corrected numbers).
+
+To release:
+
+```bash
+git commit ...                                       # commit the content first
+npm run release -- 1.1.0 "Student notes for F1–F7"   # builds from committed HEAD, uploads to R2,
+                                                     # updates src/releases.json + CHANGELOG.md, tags docs-v1.1.0
+git push --follow-tags                               # Pages rebuilds; /docs/latest now → v1.1.0
+```
+
+Anything uncommitted (e.g. notes still in review) is never included: the release builds from a clean checkout of `HEAD`.
 - When the repo is public, set `REPO_URL` in `src/content.ts` to show GitHub links on the site.
 
 ## Poster

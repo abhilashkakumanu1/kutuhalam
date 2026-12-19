@@ -18,7 +18,43 @@ export const contact = {
 export const REPO_URL = "https://github.com/abhilashkakumanu1/kutuhalam";
 
 /** Path of the full curriculum PDF in public/ (built with `npm run curriculum`). */
-export const CURRICULUM_PDF = "/kutuhalam-curriculum.pdf";
+// Documents are versioned like Docker images (see scripts/release-docs.mjs, src/releases.json):
+// /docs/v1.2.0/<file> is permanent; /docs/latest/<file> always points at the newest release.
+import releasesData from "./releases.json";
+
+export type DocKey = "curriculum" | "student" | "teacher";
+export type Release = {
+  version: string;
+  date: string;
+  commit: string;
+  summary: string;
+  files: Partial<Record<DocKey, string>>;
+};
+export const releases = releasesData.releases as unknown as Release[]; // newest first
+export const latestRelease: Release | undefined = releases[0];
+export const docUrl = (key: DocKey, tag = "latest") => `/docs/${tag}/${releasesData.documents[key].file}`;
+export const CHANGELOG_URL = "https://github.com/abhilashkakumanu1/kutuhalam/blob/main/CHANGELOG.md";
+
+export const documents: { key: DocKey; title: string; who: string; desc: string }[] = [
+  {
+    key: "curriculum",
+    title: "Curriculum",
+    who: "The plan",
+    desc: "Goals, principles, the 12-week calendar and every session planned minute by minute.",
+  },
+  {
+    key: "student",
+    title: "Student notes",
+    who: "For students",
+    desc: "Readable notes for each session: the idea explained, examples, diagrams, key words and check-yourself questions.",
+  },
+  {
+    key: "teacher",
+    title: "Teacher edition",
+    who: "For teachers",
+    desc: "The student notes plus answers, background, common misconceptions and the session plan, side by side.",
+  },
+];
 
 export const openCurriculum = {
   heading: "The whole curriculum is open",

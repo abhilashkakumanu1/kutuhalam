@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/gen-redirects.mjs && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "curriculum": "node scripts/build-curriculum.mjs",
-    "poster": "node scripts/build-poster.mjs"
+    "poster": "node scripts/build-poster.mjs",
+    "docs": "node scripts/build-curriculum.mjs && node scripts/build-notes.mjs",
+    "release": "node scripts/release-docs.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
