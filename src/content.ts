@@ -4,7 +4,7 @@
 export const WHATSAPP_NUMBER = "910000000000"; // TODO: replace with the real number
 
 /** Public GitHub repo URL. Leave empty until the repo is public; the link is hidden while empty. */
-export const REPO_URL = "";
+export const REPO_URL = "https://github.com/abhilashkakumanu1/kutuhalam";
 
 /** Path of the full curriculum PDF in public/ (built with `npm run curriculum`). */
 export const CURRICULUM_PDF = "/kutuhalam-curriculum.pdf";
