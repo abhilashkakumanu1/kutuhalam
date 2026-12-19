@@ -6,7 +6,7 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
 
 ## Edit content
 - All text (tracks, weeks, projects, FAQ, fee) lives in `src/content.ts`.
-- WhatsApp number for the register form: `WHATSAPP_NUMBER` in `src/content.ts` (digits only, with country code, e.g. `919876543210`).
+- Contact details (WhatsApp number, email, phone) are **not in the repo**. They're build-time env vars: `VITE_WHATSAPP_NUMBER`, `VITE_CONTACT_EMAIL`, `VITE_CONTACT_PHONE`. Set them in Cloudflare Pages → Settings → Variables and Secrets (Production + Preview), and locally in `.env.local` (copy `.env.example`). They're still visible on the built site, by design.
 - Link-preview tags (title, description, Open Graph) are static in `index.html` because WhatsApp doesn't run JS. Update them there if the copy changes.
 - OG image source: `assets-src/og.svg`. Re-render (needs `librsvg`):
   ```bash

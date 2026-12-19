@@ -46,6 +46,10 @@ export function RegisterForm() {
       setStatus("Please fix the highlighted fields.");
       return;
     }
+    if (!WHATSAPP_NUMBER) {
+      setStatus("WhatsApp isn't set up yet. Please use “Copy message” and send it to us.");
+      return;
+    }
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildMessage(f))}`;
     window.open(url, "_blank", "noopener");
     setStatus("Opening WhatsApp… If it didn't open, use “Copy message” and send it to us.");
@@ -56,10 +60,10 @@ export function RegisterForm() {
       setStatus("Please fill in all fields before copying.");
       return;
     }
-    const text = `${buildMessage(f)}\n\n(WhatsApp: +${WHATSAPP_NUMBER})`;
+    const text = WHATSAPP_NUMBER ? `${buildMessage(f)}\n\n(WhatsApp: +${WHATSAPP_NUMBER})` : buildMessage(f);
     try {
       await navigator.clipboard.writeText(text);
-      setStatus(`Copied! Paste it into WhatsApp and send it to +${WHATSAPP_NUMBER}.`);
+      setStatus(WHATSAPP_NUMBER ? `Copied! Paste it into WhatsApp and send it to +${WHATSAPP_NUMBER}.` : "Copied!");
     } catch {
       setStatus("Couldn't copy automatically. Please select and copy the details manually.");
     }

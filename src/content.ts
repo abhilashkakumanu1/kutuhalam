@@ -1,7 +1,18 @@
 // All editable site content lives here. Change text in this file; components read from it.
 
+// Contact details are NOT stored in this repo. They come from build-time env vars:
+// set them in Cloudflare Pages (Settings → Variables) and in a local .env.local (see .env.example).
+// Note: they are still visible on the built site, by design; this only keeps them out of git.
+const env = import.meta.env;
+
 /** WhatsApp number in international format, digits only (e.g. 919876543210). */
-export const WHATSAPP_NUMBER = "910000000000"; // TODO: replace with the real number
+export const WHATSAPP_NUMBER: string = (env.VITE_WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
+
+export const contact = {
+  email: env.VITE_CONTACT_EMAIL ?? "",
+  /** Display format, e.g. "+91 98765 43210" */
+  phone: env.VITE_CONTACT_PHONE ?? "",
+};
 
 /** Public GitHub repo URL. Leave empty until the repo is public; the link is hidden while empty. */
 export const REPO_URL = "https://github.com/abhilashkakumanu1/kutuhalam";

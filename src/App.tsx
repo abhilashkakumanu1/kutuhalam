@@ -8,6 +8,8 @@ import { useDrawOnView } from "@/lib/useDrawOnView";
 import { Bulb, Book, Coin, Flask, Gear, Globe, Pi, Sprout, Squiggle, iconFor, trackIcon } from "@/components/Doodles";
 import { cn } from "@/lib/utils";
 import {
+  WHATSAPP_NUMBER,
+  contact,
   CURRICULUM_PDF,
   REPO_URL,
   openCurriculum,
@@ -598,6 +600,34 @@ function Register() {
   );
 }
 
+function Contact() {
+  const items = [
+    contact.phone && { label: "Phone", value: contact.phone, href: `tel:${contact.phone.replace(/\s/g, "")}`, bg: "bg-[#fff1c7]" },
+    WHATSAPP_NUMBER && { label: "WhatsApp", value: "Message on WhatsApp", href: `https://wa.me/${WHATSAPP_NUMBER}`, bg: "bg-[#dcf1e2]" },
+    contact.email && { label: "Email", value: contact.email, href: `mailto:${contact.email}`, bg: "bg-[#e6f4fa]" },
+  ].filter(Boolean) as { label: string; value: string; href: string; bg: string }[];
+  if (!items.length) return null;
+  return (
+    <Section id="contact" labelledBy="contact-h" className="bg-white">
+      <SectionHead id="contact-h" kicker="Questions?" title="Talk to us directly" sub="Call, WhatsApp or email. Happy to answer anything about the program." />
+      <ul className="grid gap-4 sm:grid-cols-3">
+        {items.map((i) => (
+          <li key={i.label}>
+            <a
+              href={i.href}
+              {...(i.href.startsWith("https") ? { target: "_blank", rel: "noopener" } : {})}
+              className={cn("sticker press flex min-h-24 flex-col justify-center rounded-2xl p-5", i.bg)}
+            >
+              <span className="text-xs font-bold tracking-widest text-muted-foreground uppercase">{i.label}</span>
+              <span className="mt-1 font-heading text-lg font-extrabold break-all">{i.value}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  );
+}
+
 function Footer() {
   return (
     <footer className="border-t-2 border-ink bg-ink px-5 py-10 text-white">
@@ -663,6 +693,7 @@ export default function App() {
         <OpenCurriculum />
         <FAQ />
         <Register />
+        <Contact />
       </main>
       <Footer />
     </>
