@@ -248,8 +248,8 @@ export const rituals = {
 };
 
 export const format = {
-  fee: "₹5,000 – 10,000",
-  feeNote: "for the full program. The final fee will be announced with the first batch.",
+  fee: "₹6,000",
+  feeNote: "for the full program (first batch). Pay in one go, or in two instalments of ₹3,000.",
   covers: ["All 24 sessions, taught in person", "A shopping list and buying guidance every week", "Demo day with parents", "The full curriculum, free and open"],
   materialsNote:
     "Materials are not included. Students find and buy what they need themselves, with a short list from us a week ahead. Many items are already at home, and bigger things like the robot parts are shared by a team of five, so the cost is split. Sourcing, comparing prices and sticking to a budget are part of the learning.",
@@ -281,6 +281,10 @@ export const faq = [
   {
     q: "Do we need to buy materials?",
     a: "Yes, and finding them is part of the learning. Each week we share a short shopping list in advance. Many items are already at home (newspaper, a banana, a pot). Bigger things like the robot parts are bought and shared by a team of five, so the cost is split. Students compare prices, keep receipts and stay within a budget, with our guidance.",
+  },
+  {
+    q: "How much does it cost?",
+    a: "₹6,000 for the full 3-month program for the first batch, which works out to about ₹250 a session. You can pay in two instalments of ₹3,000. Materials are bought separately by students, with our guidance.",
   },
   {
     q: "Does my child need a laptop?",

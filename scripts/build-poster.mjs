@@ -126,7 +126,7 @@ h1 { font-family: Bricolage; font-weight: 800; font-size: 62pt; line-height: .95
     <div class="promise">
       <div class="big">No marks. No exams.<br><span>Made to sit beside school.</span></div>
       <p>Students build, grow, explain and present real projects: a robot, a crop, a mini-business, a science exhibit.</p>
-      <p class="fee">Fee: ₹5,000–10,000 (final fee with the first batch). Materials bought separately, with weekly guidance.</p>
+      <p class="fee">Fee: ₹6,000 for the full program (first batch), or two instalments of ₹3,000. Materials bought separately, with weekly guidance.</p>
     </div>
     <div class="qr">
       <div class="code">${qrSvg}</div>
