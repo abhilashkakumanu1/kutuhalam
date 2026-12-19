@@ -19,6 +19,9 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
 - PDF: `npm run curriculum` renders `public/kutuhalam-curriculum.pdf` with headless Chrome (set `CHROME_PATH` if needed). Run it locally after editing and commit the PDF; Cloudflare's build doesn't need Chrome.
 - When the repo is public, set `REPO_URL` in `src/content.ts` to show GitHub links on the site.
 
+## Poster
+`npm run poster` renders `poster/kutuhalam-poster-a4.pdf` (print at A4 or A3, it's vector) and `poster/kutuhalam-poster.png` (for WhatsApp). The QR code points to the live site. Edit text in `scripts/build-poster.mjs`.
+
 ## Run / build
 ```bash
 npm install
