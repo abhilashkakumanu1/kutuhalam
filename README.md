@@ -22,7 +22,7 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
 ## Run / build
 ```bash
 npm install
-npm run dev       # http://localhost:5173
+npm run dev       # open the URL Vite prints (5173, or the next free port)
 npm run build     # type-check + build to dist/
 npm run preview   # serve dist/ locally
 ```
