@@ -3,19 +3,39 @@
 /** WhatsApp number in international format, digits only (e.g. 919876543210). */
 export const WHATSAPP_NUMBER = "910000000000"; // TODO: replace with the real number
 
+/** Public GitHub repo URL. Leave empty until the repo is public; the link is hidden while empty. */
+export const REPO_URL = "";
+
+/** Path of the full curriculum PDF in public/ (built with `npm run curriculum`). */
+export const CURRICULUM_PDF = "/kutuhalam-curriculum.pdf";
+
+export const openCurriculum = {
+  heading: "The whole curriculum is open",
+  body: "Every session plan, materials list, project guide and the demo-day run sheet: the same document we teach from. Free to read, use and adapt for your school, club or neighbourhood, with credit.",
+  contents: [
+    "Goals and teaching principles",
+    "All 22 track sessions, rehearsal and demo day, planned minute by minute",
+    "Thinking tool, materials and safety notes for each session",
+    "Weekly rituals: reading circle, roundtables, guest speakers, stage time",
+    "Project guides with “look-fors” instead of marks",
+    "Demo-day run sheet and full materials list",
+  ],
+  license: "Curriculum shared under CC BY-SA 4.0",
+};
+
 export const site = {
   name: "Kutuhalam",
   telugu: "కుతూహలం",
   meaning: "curiosity",
   tagline: "Mental models for a well-rounded mind.",
   intro:
-    "A 12-week, in-person boot camp in Vijayawada where Class 9 and 10 students learn thinking tools from money, engineering, science, math, geography, farming, reading and speaking, and learn to use them across subjects.",
+    "A 3-month (12-week), in-person boot camp in Vijayawada where Class 9 and 10 students learn thinking tools from money, engineering, science, math, geography, farming, reading and speaking, and learn to use them across subjects.",
   url: "https://kutuhalam.abhilashkakumanu.com",
 };
 
 export const keyFacts = [
   { label: "Who", value: "Class 9 & 10", note: "ages ~14–16" },
-  { label: "Length", value: "12 weeks", note: "≈ 42 hours" },
+  { label: "Length", value: "3 months", note: "12 weeks · ≈ 42 hours" },
   { label: "When", value: "Wed + Sat", note: "1.5 h + 2 h" },
   { label: "Where", value: "Vijayawada", note: "in person, venue TBA" },
   { label: "Batch", value: "25–30 students", note: "teams of 5" },
@@ -232,7 +252,7 @@ export const format = {
   feeNote: "for the full program. The final fee will be announced with the first batch.",
   includes: ["All kits and electronics", "Materials for every experiment", "Seeds, soil and pots"],
   details: [
-    { k: "Duration", v: "12 weeks, ~42 hours" },
+    { k: "Duration", v: "3 months (12 weeks), ~42 hours" },
     { k: "Wednesday", v: "1.5 hours" },
     { k: "Saturday", v: "2 hours" },
     { k: "Batch", v: "25–30 students, teams of 5" },

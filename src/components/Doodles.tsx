@@ -152,7 +152,7 @@ export function Bulb({ title, ...p }: P) {
 export function Squiggle(p: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 120 12" fill="none" aria-hidden focusable={false} {...p}>
-      <path d="M2 6c10-8 18 8 28 0s18 8 28 0 18 8 28 0 18 8 32 0" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+      <path d="M2 6c10-8 18 8 28 0s18 8 28 0 18 8 28 0 18 8 32 0" stroke="currentColor" strokeWidth="3" strokeLinecap="round" pathLength={1} />
     </svg>
   );
 }

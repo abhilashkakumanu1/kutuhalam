@@ -14,6 +14,11 @@ Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui. Fully static: `npm run 
   sips -s format jpeg -s formatOptions 85 /tmp/og.png --out public/og-image.jpg
   ```
 
+## Open curriculum
+- Source: Markdown in `curriculum/` (CC BY-SA 4.0). Readable directly on GitHub.
+- PDF: `npm run curriculum` renders `public/kutuhalam-curriculum.pdf` with headless Chrome (set `CHROME_PATH` if needed). Run it locally after editing and commit the PDF; Cloudflare's build doesn't need Chrome.
+- When the repo is public, set `REPO_URL` in `src/content.ts` to show GitHub links on the site.
+
 ## Run / build
 ```bash
 npm install

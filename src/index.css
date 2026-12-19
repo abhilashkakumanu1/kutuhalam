@@ -150,6 +150,8 @@
   }
   .scribble {
     background-image: linear-gradient(transparent 62%, var(--turmeric) 62%, var(--turmeric) 90%, transparent 90%);
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
     padding: 0 0.1em;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
@@ -179,5 +181,45 @@
   }
   to {
     transform: scaleY(1);
+  }
+}
+
+/* Highlight + squiggle "draw" animation (see src/lib/useDrawOnView.ts) */
+.squiggle path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.drawn .scribble {
+  animation: scribble-draw 0.75s 0.1s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.drawn .squiggle path {
+  animation: squiggle-draw 0.7s 0.45s ease-out forwards;
+}
+@keyframes scribble-draw {
+  from {
+    background-size: 0% 100%;
+  }
+  to {
+    background-size: 100% 100%;
+  }
+}
+@keyframes squiggle-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scribble {
+    background-size: 100% 100%;
+  }
+  .squiggle path {
+    stroke-dashoffset: 0;
+  }
+  .drawn .scribble,
+  .drawn .squiggle path {
+    animation: none;
   }
 }

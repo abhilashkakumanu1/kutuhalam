@@ -1,11 +1,16 @@
+import { useEffect } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { RegisterForm } from "@/components/RegisterForm";
-import { Bulb, Coin, Flask, Gear, Globe, Pi, Sprout, Squiggle, iconFor, trackIcon } from "@/components/Doodles";
+import { useDrawOnView } from "@/lib/useDrawOnView";
+import { Bulb, Book, Coin, Flask, Gear, Globe, Pi, Sprout, Squiggle, iconFor, trackIcon } from "@/components/Doodles";
 import { cn } from "@/lib/utils";
 import {
+  CURRICULUM_PDF,
+  REPO_URL,
+  openCurriculum,
   demoDay,
   faq,
   format,
@@ -25,6 +30,7 @@ const navLinks = [
   { href: "#week", label: "A week" },
   { href: "#outline", label: "12 weeks" },
   { href: "#fee", label: "Fee" },
+  { href: "#curriculum", label: "Curriculum" },
   { href: "#faq", label: "FAQ" },
 ];
 
@@ -62,12 +68,12 @@ function CTA({ className, children = "Register interest" }: { className?: string
 
 function SectionHead({ kicker, title, sub, id }: { kicker: string; title: React.ReactNode; sub?: string; id?: string }) {
   return (
-    <header className="mb-8 max-w-2xl md:mb-12">
+    <header className="draw-on-view mb-8 max-w-2xl md:mb-12">
       <p className="mb-2 font-heading text-sm font-bold tracking-widest text-chilli uppercase">{kicker}</p>
       <h2 id={id} className="text-3xl font-extrabold md:text-5xl">
         {title}
       </h2>
-      <Squiggle className="mt-3 h-3 w-28 text-turmeric" />
+      <Squiggle className="squiggle mt-3 h-3 w-28 text-turmeric" />
       {sub && <p className="mt-4 text-lg text-muted-foreground">{sub}</p>}
     </header>
   );
@@ -126,7 +132,7 @@ function Hero() {
               Telugu for <em className="font-bold text-ink not-italic">“{site.meaning}”</em>
             </span>
           </p>
-          <p className="mt-6 font-heading text-2xl font-bold md:text-4xl">
+          <p className="draw-on-view mt-6 font-heading text-2xl font-bold md:text-4xl">
             <span className="scribble">{site.tagline}</span>
           </p>
           <p className="mt-5 max-w-xl text-lg text-muted-foreground">{site.intro}</p>
@@ -268,7 +274,7 @@ function Tracks() {
         sub="22 track sessions, a rehearsal and demo day. Finance is the pivot: its ideas show up in every other track."
       />
       <Tabs defaultValue="finance" className="gap-6">
-        <div className="-mx-5 overflow-x-auto px-5 pb-2 [scrollbar-width:thin]">
+        <div className="-mx-5 overflow-x-auto px-5 pt-2 pb-3 [scrollbar-width:thin]">
           <TabsList className="h-auto w-max gap-2 bg-transparent p-0">
             {tracks.map((t) => {
               const Icon = trackIcon[t.id];
@@ -414,12 +420,12 @@ function Outline() {
 function Rituals() {
   return (
     <Section id="rituals" labelledBy="rituals-h" className="bg-ink text-white">
-      <header className="mb-10 max-w-2xl">
+      <header className="draw-on-view mb-10 max-w-2xl">
         <p className="mb-2 font-heading text-sm font-bold tracking-widest text-turmeric uppercase">Every Saturday</p>
         <h2 id="rituals-h" className="text-3xl font-extrabold md:text-5xl">
           Weekly rituals
         </h2>
-        <Squiggle className="mt-3 h-3 w-28 text-turmeric" />
+        <Squiggle className="squiggle mt-3 h-3 w-28 text-turmeric" />
         <p className="mt-4 text-lg text-white/80">{rituals.intro}</p>
       </header>
       <ul className="grid gap-4 sm:grid-cols-2">
@@ -500,11 +506,60 @@ function DemoDay() {
   );
 }
 
+function OpenCurriculum() {
+  return (
+    <Section id="curriculum" labelledBy="curriculum-h" className="overflow-hidden bg-white">
+      <div className="grid items-start gap-8 md:grid-cols-[1fr_1.1fr]">
+        <div>
+          <SectionHead
+            id="curriculum-h"
+            kicker="Open source"
+            title={
+              <>
+                The whole curriculum is <span className="scribble">open</span>
+              </>
+            }
+            sub={openCurriculum.body}
+          />
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href={CURRICULUM_PDF}
+              className="sticker press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 font-heading text-lg font-bold text-white"
+            >
+              Download curriculum (PDF)
+            </a>
+            {REPO_URL && (
+              <a href={REPO_URL} className="inline-flex min-h-12 items-center px-2 font-bold underline decoration-2 underline-offset-4">
+                Source on GitHub
+              </a>
+            )}
+          </div>
+          <p className="mt-4 text-sm text-muted-foreground">{openCurriculum.license}: use it, adapt it, share it, with credit.</p>
+        </div>
+        <div className="sticker relative rotate-1 rounded-3xl bg-paper p-6 md:p-8">
+          <Book className="absolute -top-8 -right-2 size-16 rotate-12 md:-right-4" />
+          <p className="font-heading text-sm font-bold tracking-widest text-chilli uppercase">Inside the PDF</p>
+          <ul className="mt-4 grid gap-3">
+            {openCurriculum.contents.map((c) => (
+              <li key={c} className="flex gap-3 font-semibold">
+                <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-turmeric text-sm">
+                  ✓
+                </span>
+                {c}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
 function FAQ() {
   return (
-    <Section id="faq" labelledBy="faq-h" className="bg-white">
+    <Section id="faq" labelledBy="faq-h">
       <SectionHead id="faq-h" kicker="Questions parents ask" title="FAQ" />
-      <Accordion type="single" collapsible className="sticker max-w-3xl rounded-3xl bg-paper">
+      <Accordion type="single" collapsible className="sticker max-w-3xl rounded-3xl bg-white">
         {faq.map((f, i) => (
           <AccordionItem key={f.q} value={`q${i}`} className="border-ink not-last:border-b-2">
             <AccordionTrigger className="min-h-14 items-center px-5 py-4 font-heading text-lg font-bold hover:no-underline">
@@ -549,13 +604,36 @@ function Footer() {
           </p>
           <p className="text-white/75">{site.tagline}</p>
         </div>
-        <p className="text-white/75">In person in Vijayawada · For Class 9 & 10 · © {new Date().getFullYear()}</p>
+        <div className="text-white/75 md:text-right">
+          <p>In person in Vijayawada · © {new Date().getFullYear()}</p>
+          <p>
+            <a href={CURRICULUM_PDF} className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-white">
+              Open curriculum (PDF)
+            </a>
+            {REPO_URL && (
+              <>
+                {" · "}
+                <a href={REPO_URL} className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-white">
+                  GitHub
+                </a>
+              </>
+            )}
+            {" · "}
+            {openCurriculum.license}
+          </p>
+        </div>
       </div>
     </footer>
   );
 }
 
 export default function App() {
+  useDrawOnView();
+  // Shared links like /#register: scroll once React has rendered the target
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+  }, []);
   return (
     <>
       <a
@@ -575,6 +653,7 @@ export default function App() {
         <Rituals />
         <Fee />
         <DemoDay />
+        <OpenCurriculum />
         <FAQ />
         <Register />
       </main>
