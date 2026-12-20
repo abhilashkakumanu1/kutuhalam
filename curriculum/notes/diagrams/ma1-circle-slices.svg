@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A circle cut into 16 slices, rearranged alternately point-up and point-down into a shape like a bumpy rectangle with height r and length pi r.">
+<rect width="720" height="300" fill="#fff"/>
+<path d="M110,150 L180.0,150.0 A70,70 0 0 1 174.7,176.8 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L174.7,176.8 A70,70 0 0 1 159.5,199.5 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L159.5,199.5 A70,70 0 0 1 136.8,214.7 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L136.8,214.7 A70,70 0 0 1 110.0,220.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L110.0,220.0 A70,70 0 0 1 83.2,214.7 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L83.2,214.7 A70,70 0 0 1 60.5,199.5 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L60.5,199.5 A70,70 0 0 1 45.3,176.8 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L45.3,176.8 A70,70 0 0 1 40.0,150.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L40.0,150.0 A70,70 0 0 1 45.3,123.2 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L45.3,123.2 A70,70 0 0 1 60.5,100.5 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L60.5,100.5 A70,70 0 0 1 83.2,85.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L83.2,85.3 A70,70 0 0 1 110.0,80.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L110.0,80.0 A70,70 0 0 1 136.8,85.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L136.8,85.3 A70,70 0 0 1 159.5,100.5 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L159.5,100.5 A70,70 0 0 1 174.7,123.2 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M110,150 L174.7,123.2 A70,70 0 0 1 180.0,150.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<line x1="110.0" y1="150.0" x2="180.0" y2="150.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<text x="145.0" y="144.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" stroke="#fff" stroke-width="4" paint-order="stroke">r</text>
+<text x="110.0" y="250.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >16 equal slices</text>
+<path d="M194,150 h30" stroke="#1f1a2e" stroke-width="2.5"/><path d="M230,150 l-12,-7 v14 z" fill="#1f1a2e"/>
+<path d="M290.0,115.7 L276.3,184.3 A70,70 0 0 0 303.7,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M303.7,184.3 L290.0,115.7 A70,70 0 0 1 317.3,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M317.3,115.7 L303.7,184.3 A70,70 0 0 0 331.0,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M331.0,184.3 L317.3,115.7 A70,70 0 0 1 344.6,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M344.6,115.7 L331.0,184.3 A70,70 0 0 0 358.3,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M358.3,184.3 L344.6,115.7 A70,70 0 0 1 371.9,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M371.9,115.7 L358.3,184.3 A70,70 0 0 0 385.6,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M385.6,184.3 L371.9,115.7 A70,70 0 0 1 399.3,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M399.3,115.7 L385.6,184.3 A70,70 0 0 0 412.9,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M412.9,184.3 L399.3,115.7 A70,70 0 0 1 426.6,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M426.6,115.7 L412.9,184.3 A70,70 0 0 0 440.2,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M440.2,184.3 L426.6,115.7 A70,70 0 0 1 453.9,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M453.9,115.7 L440.2,184.3 A70,70 0 0 0 467.5,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M467.5,184.3 L453.9,115.7 A70,70 0 0 1 481.2,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M481.2,115.7 L467.5,184.3 A70,70 0 0 0 494.8,184.3 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="1.2"/>
+<path d="M494.8,184.3 L481.2,115.7 A70,70 0 0 1 508.5,115.7 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="1.2"/>
+<line x1="260.3" y1="115.7" x2="260.3" y2="184.3" stroke="#4b3fa8" stroke-width="2" stroke-linecap="round" />
+<text x="252.3" y="155.0" text-anchor="end" font-size="15" font-weight="800" fill="#4b3fa8" font-family="Nunito, Helvetica, Arial, sans-serif" >r</text>
+<line x1="276.3" y1="206.3" x2="508.5" y2="206.3" stroke="#4b3fa8" stroke-width="2" stroke-linecap="round" />
+<text x="392.4" y="228.3" text-anchor="middle" font-size="14" font-weight="800" fill="#4b3fa8" font-family="Nunito, Helvetica, Arial, sans-serif" >πr  (half the circumference)</text>
+<text x="392.4" y="95.7" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >area ≈ πr × r = πr²</text>
+</svg>

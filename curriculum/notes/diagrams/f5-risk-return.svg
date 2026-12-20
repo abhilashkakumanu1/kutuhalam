@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Risk-return chart. Fixed deposit at low risk and low return; gold in the middle; an index mutual fund higher; one company's shares at the top right.">
+<rect width="640" height="380" fill="#fff"/>
+<line x1="70.0" y1="320.0" x2="610.0" y2="320.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="70.0" y1="320.0" x2="70.0" y2="30.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<path d="M610,320 l-10,-6 v12 z" fill="#1f1a2e"/>
+<path d="M70,30 l-6,10 h12 z" fill="#1f1a2e"/>
+<text x="340.0" y="360.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Risk: how uncertain the result is →</text>
+<text x="24.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" transform="rotate(-90 24 175.0)">Possible return →</text>
+<path d="M110,290 Q340.0,215.0 560,60" fill="none" stroke="#e8e1d4" stroke-width="18" stroke-linecap="round"/>
+<circle cx="134.8" cy="279.4" r="11" fill="#2f8f4e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="152.8" y="277.4" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Fixed deposit</text>
+<text x="152.8" y="294.4" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Very low risk, steady</text>
+<circle cx="286.0" cy="209.8" r="11" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="304.0" y="207.8" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Gold</text>
+<text x="304.0" y="224.8" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Moves with world events</text>
+<circle cx="404.8" cy="146.0" r="11" fill="#0e7c86" stroke="#1f1a2e" stroke-width="2"/>
+<text x="422.8" y="144.0" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Mutual fund (index)</text>
+<text x="422.8" y="161.0" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Spread over many companies</text>
+<circle cx="534.4" cy="70.6" r="11" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<text x="516.4" y="68.6" text-anchor="end" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >One company's shares</text>
+<text x="516.4" y="85.6" text-anchor="end" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Can rise or fall a lot</text>
+<text x="610.0" y="312.0" text-anchor="end" font-size="11" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >General pattern, not exact positions</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="Comparison of Greenland and Africa: similar on a Mercator map; in reality Africa is about 14 times larger.">
+<rect width="680" height="300" fill="#fff"/>
+<text x="170.0" y="34.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >On a Mercator map</text>
+<text x="510.0" y="34.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >True size (areas to scale)</text>
+<circle cx="110" cy="160" r="70" fill="#cfe8f3" stroke="#1f1a2e" stroke-width="2"/>
+<text x="110.0" y="165.0" text-anchor="middle" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Greenland</text>
+<circle cx="250" cy="160" r="73.5" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="250.0" y="165.0" text-anchor="middle" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Africa</text>
+<text x="180.0" y="270.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >They look about the same size</text>
+<circle cx="540" cy="160" r="100" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="540.0" y="165.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Africa</text>
+<circle cx="410" cy="233.3" r="26.7" fill="#cfe8f3" stroke="#1f1a2e" stroke-width="2"/>
+<text x="410.0" y="198.6" text-anchor="middle" font-size="13" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Greenland</text>
+<text x="500.0" y="288.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Africa is about 14× bigger (shapes simplified)</text>
+<line x1="340.0" y1="50.0" x2="340.0" y2="280.0" stroke="#e8e1d4" stroke-width="2" stroke-linecap="round" />
+</svg>

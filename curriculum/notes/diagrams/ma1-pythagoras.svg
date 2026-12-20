@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Two equal squares of side a plus b. Left: four triangles in the corners leave a tilted square of area c squared. Right: the same four triangles as two rectangles leave squares of area a squared and b squared.">
+<rect width="640" height="320" fill="#fff"/>
+<rect x="60" y="50" width="210" height="210" fill="#fff" stroke="#1f1a2e" stroke-width="2.5"/>
+<path d="M150,50 L270,140 L180,260 L60,170 Z" fill="#cfe8f3" stroke="#1f1a2e" stroke-width="2"/>
+<text x="165.0" y="163.0" text-anchor="middle" font-size="24" font-weight="800" fill="#4b3fa8" font-family="Nunito, Helvetica, Arial, sans-serif" >c²</text>
+<path d="M60.0,50.0 L150.0,50.0 L60.0,170.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M150.0,50.0 L270.0,50.0 L270.0,140.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M270.0,140.0 L270.0,260.0 L180.0,260.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M180.0,260.0 L60.0,260.0 L60.0,170.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="105.0" y="42.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >a</text>
+<text x="210.0" y="42.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >b</text>
+<rect x="380" y="50" width="210" height="210" fill="#fff" stroke="#1f1a2e" stroke-width="2.5"/>
+<rect x="380" y="50" width="90" height="90" fill="#cfe8f3" stroke="#1f1a2e" stroke-width="2"/>
+<rect x="470" y="140" width="120" height="120" fill="#cfe8f3" stroke="#1f1a2e" stroke-width="2"/>
+<text x="425.0" y="103.0" text-anchor="middle" font-size="22" font-weight="800" fill="#4b3fa8" font-family="Nunito, Helvetica, Arial, sans-serif" >a²</text>
+<text x="530.0" y="208.0" text-anchor="middle" font-size="24" font-weight="800" fill="#4b3fa8" font-family="Nunito, Helvetica, Arial, sans-serif" >b²</text>
+<path d="M470.0,50.0 L590.0,50.0 L590.0,140.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M470.0,50.0 L470.0,140.0 L590.0,140.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M380.0,140.0 L470.0,140.0 L380.0,260.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<path d="M470.0,140.0 L470.0,260.0 L380.0,260.0 Z" fill="#f6b40e" stroke="#1f1a2e" stroke-width="2"/>
+<text x="425.0" y="42.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >a</text>
+<text x="530.0" y="42.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >b</text>
+<text x="165.0" y="290.0" text-anchor="middle" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Square A: four triangles + c²</text>
+<text x="485.0" y="290.0" text-anchor="middle" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Square B: four triangles + a² + b²</text>
+<text x="320.0" y="161.0" text-anchor="middle" font-size="30" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >=</text>
+</svg>

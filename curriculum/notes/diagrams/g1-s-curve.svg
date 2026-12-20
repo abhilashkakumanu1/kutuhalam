@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="An S-shaped growth curve: slow at first, then fast, then levelling off.">
+<rect width="640" height="340" fill="#fff"/>
+<line x1="64.0" y1="284.0" x2="610.0" y2="284.0" stroke="#e8e1d4" stroke-width="1" stroke-linecap="round" />
+<text x="56.0" y="288.0" text-anchor="end" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >0 cm</text>
+<line x1="64.0" y1="204.6" x2="610.0" y2="204.6" stroke="#e8e1d4" stroke-width="1" stroke-linecap="round" />
+<text x="56.0" y="208.6" text-anchor="end" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >10 cm</text>
+<line x1="64.0" y1="125.2" x2="610.0" y2="125.2" stroke="#e8e1d4" stroke-width="1" stroke-linecap="round" />
+<text x="56.0" y="129.2" text-anchor="end" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >20 cm</text>
+<line x1="64.0" y1="45.9" x2="610.0" y2="45.9" stroke="#e8e1d4" stroke-width="1" stroke-linecap="round" />
+<text x="56.0" y="49.9" text-anchor="end" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >30 cm</text>
+<text x="64.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >0</text>
+<text x="155.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >2</text>
+<text x="246.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >4</text>
+<text x="337.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >6</text>
+<text x="428.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >8</text>
+<text x="519.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >10</text>
+<text x="610.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >12</text>
+<path d="M64.0,282.9 L68.5,282.8 L73.1,282.7 L77.7,282.6 L82.2,282.5 L86.8,282.3 L91.3,282.2 L95.8,282.0 L100.4,281.8 L104.9,281.6 L109.5,281.4 L114.1,281.1 L118.6,280.9 L123.2,280.6 L127.7,280.3 L132.2,279.9 L136.8,279.5 L141.3,279.1 L145.9,278.7 L150.4,278.2 L155.0,277.7 L159.6,277.1 L164.1,276.5 L168.6,275.8 L173.2,275.0 L177.8,274.2 L182.3,273.3 L186.9,272.4 L191.4,271.3 L195.9,270.2 L200.5,269.0 L205.1,267.7 L209.6,266.3 L214.1,264.7 L218.7,263.1 L223.2,261.3 L227.8,259.4 L232.3,257.3 L236.9,255.1 L241.5,252.7 L246.0,250.2 L250.5,247.5 L255.1,244.7 L259.6,241.6 L264.2,238.4 L268.8,235.0 L273.3,231.4 L277.9,227.6 L282.4,223.6 L287.0,219.5 L291.5,215.2 L296.0,210.7 L300.6,206.0 L305.1,201.2 L309.7,196.3 L314.2,191.3 L318.8,186.1 L323.4,180.9 L327.9,175.6 L332.4,170.3 L337.0,164.9 L341.6,159.6 L346.1,154.3 L350.7,149.0 L355.2,143.7 L359.8,138.6 L364.3,133.5 L368.9,128.6 L373.4,123.8 L378.0,119.2 L382.5,114.7 L387.1,110.4 L391.6,106.2 L396.1,102.3 L400.7,98.5 L405.2,94.9 L409.8,91.5 L414.4,88.3 L418.9,85.2 L423.4,82.3 L428.0,79.7 L432.5,77.1 L437.1,74.8 L441.7,72.6 L446.2,70.5 L450.8,68.6 L455.3,66.8 L459.8,65.1 L464.4,63.6 L468.9,62.2 L473.5,60.9 L478.1,59.7 L482.6,58.5 L487.2,57.5 L491.7,56.5 L496.2,55.7 L500.8,54.8 L505.3,54.1 L509.9,53.4 L514.5,52.8 L519.0,52.2 L523.5,51.7 L528.1,51.2 L532.7,50.7 L537.2,50.3 L541.8,50.0 L546.3,49.6 L550.8,49.3 L555.4,49.0 L560.0,48.7 L564.5,48.5 L569.0,48.3 L573.6,48.1 L578.2,47.9 L582.7,47.7 L587.2,47.5 L591.8,47.4 L596.4,47.3 L600.9,47.2 L605.5,47.0 L610.0,46.9" fill="none" stroke="#2f8f4e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="109.5" cy="281.4" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="155.0" cy="277.7" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="200.5" cy="269.0" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="246.0" cy="250.2" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="291.5" cy="215.2" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="337.0" cy="164.9" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="382.5" cy="114.7" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="428.0" cy="79.7" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="473.5" cy="60.9" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="519.0" cy="52.2" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="564.5" cy="48.5" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<circle cx="610.0" cy="46.9" r="4" fill="#fff" stroke="#2f8f4e" stroke-width="2"/>
+<text x="118.6" y="236.4" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >1. Slow start</text>
+<text x="118.6" y="253.4" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >roots, first leaves</text>
+<text x="355.2" y="172.9" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >2. Fast growth</text>
+<text x="355.2" y="189.9" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >more leaves → more food</text>
+<text x="459.8" y="109.4" text-anchor="start" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >3. Levelling off</text>
+<text x="459.8" y="126.4" text-anchor="start" font-size="12" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >limits of pot, light, nutrients</text>
+<text x="337.0" y="328.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Week</text>
+<text x="610.0" y="34.0" text-anchor="end" font-size="11" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Example shape, not real data</text>
+</svg>

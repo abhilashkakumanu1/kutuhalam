@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="Series: two LEDs in one chain with one resistor. Parallel: each LED on its own branch with its own resistor.">
+<rect width="780" height="300" fill="#fff"/>
+<text x="210.0" y="30.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Series: one chain</text>
+<line x1="70.0" y1="70.0" x2="70.0" y2="144.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="54.0" y1="144.0" x2="86.0" y2="144.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="62.0" y1="156.0" x2="78.0" y2="156.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="70.0" y1="156.0" x2="70.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="46.0" y="148.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >+</text>
+<text x="46.0" y="168.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >−</text>
+<text x="30.0" y="156.0" text-anchor="end" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >5 V</text>
+<line x1="70.0" y1="70.0" x2="100.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M100.0,70.0 L110.0,70.0 L113.3,62.0 L120.0,78.0 L126.7,62.0 L133.3,78.0 L140.0,62.0 L146.7,78.0 L150.0,70.0 L160.0,70.0" fill="none" stroke="#1f1a2e" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="130.0" y="56.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >220 Ω</text>
+<line x1="160.0" y1="70.0" x2="170.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M170,59.0 L192,70 L170,81.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<line x1="192.0" y1="59.0" x2="192.0" y2="81.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="192.0" y1="70.0" x2="202.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M185.0,57.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M192.0,48.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<path d="M194.0,57.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M201.0,48.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<line x1="202.0" y1="70.0" x2="212.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="212.0" y1="70.0" x2="222.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M222,59.0 L244,70 L222,81.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<line x1="244.0" y1="59.0" x2="244.0" y2="81.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="244.0" y1="70.0" x2="254.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M237.0,57.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M244.0,48.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<path d="M246.0,57.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M253.0,48.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<line x1="254.0" y1="70.0" x2="360.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="360.0" y1="70.0" x2="360.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="360.0" y1="230.0" x2="70.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="210.0" y="256.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Both dim. Remove one: both go off.</text>
+<text x="620.0" y="30.0" text-anchor="middle" font-size="16" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >Parallel: separate branches</text>
+<line x1="480.0" y1="70.0" x2="480.0" y2="144.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="464.0" y1="144.0" x2="496.0" y2="144.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="472.0" y1="156.0" x2="488.0" y2="156.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="480.0" y1="156.0" x2="480.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="456.0" y="148.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >+</text>
+<text x="456.0" y="168.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >−</text>
+<text x="440.0" y="156.0" text-anchor="end" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >5 V</text>
+<line x1="480.0" y1="70.0" x2="750.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="480.0" y1="230.0" x2="750.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<circle cx="610" cy="70" r="4" fill="#1f1a2e"/>
+<circle cx="610" cy="230" r="4" fill="#1f1a2e"/>
+<path d="M610.0,70.0 L610.0,80.0 L602.0,83.3 L618.0,90.0 L602.0,96.7 L618.0,103.3 L602.0,110.0 L618.0,116.7 L610.0,120.0 L610.0,130.0" fill="none" stroke="#1f1a2e" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="594.0" y="105.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >220 Ω</text>
+<line x1="610.0" y1="130.0" x2="610.0" y2="140.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M599.0,140 L610,162 L621.0,140 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<line x1="599.0" y1="162.0" x2="621.0" y2="162.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="610.0" y1="162.0" x2="610.0" y2="172.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M623.0,155.0 l9,-7" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M632.0,148.0 l-1,5 l-3,-3 z" fill="#e2552d"/>
+<path d="M623.0,164.0 l9,-7" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M632.0,157.0 l-1,5 l-3,-3 z" fill="#e2552d"/>
+<line x1="610.0" y1="172.0" x2="610.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<circle cx="710" cy="70" r="4" fill="#1f1a2e"/>
+<circle cx="710" cy="230" r="4" fill="#1f1a2e"/>
+<path d="M710.0,70.0 L710.0,80.0 L702.0,83.3 L718.0,90.0 L702.0,96.7 L718.0,103.3 L702.0,110.0 L718.0,116.7 L710.0,120.0 L710.0,130.0" fill="none" stroke="#1f1a2e" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="726.0" y="105.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >220 Ω</text>
+<line x1="710.0" y1="130.0" x2="710.0" y2="140.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M699.0,140 L710,162 L721.0,140 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<line x1="699.0" y1="162.0" x2="721.0" y2="162.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="710.0" y1="162.0" x2="710.0" y2="172.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M723.0,155.0 l9,-7" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M732.0,148.0 l-1,5 l-3,-3 z" fill="#e2552d"/>
+<path d="M723.0,164.0 l9,-7" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M732.0,157.0 l-1,5 l-3,-3 z" fill="#e2552d"/>
+<line x1="710.0" y1="172.0" x2="710.0" y2="230.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="750.0" y1="70.0" x2="750.0" y2="70.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="620.0" y="256.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >Both bright. Remove one: the other stays on.</text>
+</svg>

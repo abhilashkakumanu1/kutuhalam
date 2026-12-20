@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-label="Periscope ray diagram: light enters a window at the top, hits a mirror at 45 degrees, travels down the tube, hits a second parallel mirror at 45 degrees, and exits into the eye.">
+<rect width="600" height="430" fill="#fff"/>
+<rect x="250" y="40" width="80" height="340" fill="#fff6e6" stroke="#1f1a2e" stroke-width="3"/>
+<line x1="250.0" y1="60.0" x2="250.0" y2="130.0" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+<line x1="330.0" y1="290.0" x2="330.0" y2="360.0" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+<line x1="258.0" y1="63.0" x2="322.0" y2="127.0" stroke="#0e7c86" stroke-width="6" stroke-linecap="round" />
+<line x1="258.0" y1="293.0" x2="322.0" y2="357.0" stroke="#0e7c86" stroke-width="6" stroke-linecap="round" />
+<text x="342.0" y="99.0" text-anchor="start" font-size="13" font-weight="700" fill="#0e7c86" font-family="Nunito, Helvetica, Arial, sans-serif" >mirror at 45°</text>
+<text x="238.0" y="329.0" text-anchor="end" font-size="13" font-weight="700" fill="#0e7c86" font-family="Nunito, Helvetica, Arial, sans-serif" >mirror at 45°</text>
+<path d="M60,95 L290.0,95 L290.0,325 L520,325" stroke="#e2552d" stroke-width="3" fill="none" stroke-dasharray="0"/>
+<path d="M160,95 l-12,-7 v14 z" fill="#e2552d"/>
+<path d="M290.0,210.0 l-7,-12 h14 z" fill="#e2552d"/>
+<path d="M470,325 l-12,-7 v14 z" fill="#e2552d"/>
+<text x="60.0" y="81.0" text-anchor="start" font-size="13" font-weight="700" fill="#e2552d" font-family="Nunito, Helvetica, Arial, sans-serif" >light from the object</text>
+<rect x="28" y="85" width="8" height="40" fill="#8a5a2b"/><circle cx="32" cy="75" r="20" fill="#2f8f4e"/>
+<ellipse cx="540" cy="325" rx="24" ry="14" fill="#fff" stroke="#1f1a2e" stroke-width="2"/><circle cx="532" cy="325" r="7" fill="#1f1a2e"/>
+<text x="540.0" y="359.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >your eye</text>
+<rect x="120" y="155" width="24" height="225" fill="#d9cdb8" stroke="#1f1a2e"/>
+<text x="132.0" y="404.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >a wall</text>
+<text x="290.0" y="404.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >tube</text>
+</svg>

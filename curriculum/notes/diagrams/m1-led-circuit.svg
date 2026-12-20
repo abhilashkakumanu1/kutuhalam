@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-label="LED circuit: 5 volts, through a 220 ohm resistor, through an LED, back to ground.">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="110.0" y1="50.0" x2="110.0" y2="124.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="94.0" y1="124.0" x2="126.0" y2="124.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="102.0" y1="136.0" x2="118.0" y2="136.0" stroke="#1f1a2e" stroke-width="3" stroke-linecap="round" />
+<line x1="110.0" y1="136.0" x2="110.0" y2="210.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="86.0" y="128.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >+</text>
+<text x="86.0" y="148.0" text-anchor="middle" font-size="15" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >−</text>
+<text x="70.0" y="136.0" text-anchor="end" font-size="14" font-weight="800" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >5 V</text>
+<line x1="110.0" y1="50.0" x2="170.0" y2="50.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M170.0,50.0 L190.0,50.0 L193.3,42.0 L200.0,58.0 L206.7,42.0 L213.3,58.0 L220.0,42.0 L226.7,58.0 L230.0,50.0 L250.0,50.0" fill="none" stroke="#1f1a2e" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="210.0" y="36.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >220 Ω</text>
+<line x1="250.0" y1="50.0" x2="300.0" y2="50.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="300.0" y1="50.0" x2="310.0" y2="50.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M310,39.0 L332,50 L310,61.0 Z" fill="#e2552d" stroke="#1f1a2e" stroke-width="2"/>
+<line x1="332.0" y1="39.0" x2="332.0" y2="61.0" stroke="#1f1a2e" stroke-width="2.5" stroke-linecap="round" />
+<line x1="332.0" y1="50.0" x2="342.0" y2="50.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<path d="M325.0,37.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M332.0,28.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<path d="M334.0,37.0 l7,-9" stroke="#e2552d" stroke-width="1.8" fill="none"/><path d="M341.0,28.0 l-5,1 l3,3 z" fill="#e2552d"/>
+<text x="321.0" y="80.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1a2e" font-family="Nunito, Helvetica, Arial, sans-serif" >LED</text>
+<text x="311.0" y="24.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >long leg (+) → short leg (−)</text>
+<line x1="342.0" y1="50.0" x2="450.0" y2="50.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="450.0" y1="50.0" x2="450.0" y2="210.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<line x1="450.0" y1="210.0" x2="110.0" y2="210.0" stroke="#1f1a2e" stroke-width="2.2" stroke-linecap="round" />
+<text x="280.0" y="234.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5b5468" font-family="Nunito, Helvetica, Arial, sans-serif" >back to 0 V (ground): the loop is complete</text>
+<path d="M464,116.0 v28 l-6,-8 m6,8 l6,-8" stroke="#0e7c86" stroke-width="2" fill="none"/>
+<text x="474.0" y="134.0" text-anchor="start" font-size="12" font-weight="400" fill="#0e7c86" font-family="Nunito, Helvetica, Arial, sans-serif" >current</text>
+</svg>
