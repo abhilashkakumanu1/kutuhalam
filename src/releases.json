@@ -16,6 +16,17 @@
   },
   "releases": [
     {
+      "version": "1.1.0",
+      "date": "2026-12-20",
+      "commit": "e912a35",
+      "summary": "Student notes and teacher edition for every session (first draft).",
+      "files": {
+        "curriculum": "curriculum.pdf",
+        "student": "student-notes.pdf",
+        "teacher": "teacher-edition.pdf"
+      }
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-19",
       "commit": "f3890a7",
