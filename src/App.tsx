@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -93,7 +93,22 @@ function Section({ id, className, children, labelledBy }: { id: string; classNam
   );
 }
 
+// Mobile menu: page order, plus sections that don't fit in the desktop bar.
+const mobileLinks = [
+  ...navLinks.slice(0, 4),
+  { href: "#demo-day", label: "Demo day" },
+  ...navLinks.slice(4),
+  { href: "#contact", label: "Contact" },
+];
+
 function Nav() {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
   return (
     <nav aria-label="Main" className="sticky top-0 z-40 border-b-2 border-ink bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/85">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5">
@@ -110,13 +125,42 @@ function Nav() {
             </li>
           ))}
         </ul>
-        <a
-          href="#register"
-          className="sticker-sm press inline-flex min-h-11 items-center rounded-full bg-turmeric px-4 font-heading font-bold"
-        >
-          Register<span className="hidden sm:inline">&nbsp;interest</span>
-        </a>
+        <div className="flex items-center gap-2">
+          <a
+            href="#register"
+            className="sticker-sm press inline-flex min-h-11 items-center rounded-full bg-turmeric px-4 font-heading font-bold"
+          >
+            Register<span className="hidden sm:inline">&nbsp;interest</span>
+          </a>
+          <button
+            type="button"
+            className="inline-flex size-11 items-center justify-center rounded-full border-2 border-ink bg-white md:hidden"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            onClick={() => setOpen((o) => !o)}
+          >
+            <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+              {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+            </svg>
+          </button>
+        </div>
       </div>
+      {open && (
+        <ul id="mobile-menu" className="grid grid-cols-2 gap-2 border-t-2 border-ink bg-paper px-5 py-4 md:hidden">
+          {mobileLinks.map((l) => (
+            <li key={l.href}>
+              <a
+                href={l.href}
+                onClick={() => setOpen(false)}
+                className="flex min-h-11 items-center rounded-xl border-2 border-ink bg-white px-4 font-heading font-bold active:bg-accent"
+              >
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </nav>
   );
 }
